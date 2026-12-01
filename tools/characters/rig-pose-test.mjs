@@ -55,8 +55,10 @@ if (clipsDir) {
     }
   }
   const idle = samplers.get('idle');
-  const idleOverrides = clipOverrides(rig, idle, idle.duration * IDLE_ARM_SAMPLE);
-  armIdle = armAngles(rig, setup, skinPositions(rig, idleOverrides), idleOverrides);
+  if (idle) {
+    const idleOverrides = clipOverrides(rig, idle, idle.duration * IDLE_ARM_SAMPLE);
+    armIdle = armAngles(rig, setup, skinPositions(rig, idleOverrides), idleOverrides);
+  }
 }
 
 const triangles = rig.prims.reduce((sum, p) => sum + (p.idx ? p.idx.length : p.count) / 3, 0);
