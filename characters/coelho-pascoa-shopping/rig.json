@@ -6,6 +6,7 @@
     "handPartOffset": 0.03
   },
   "weights": {
+    "jointSmooth": { "joints": ["LeftForeArm", "RightForeArm"], "radius": 0.04, "iterations": 20, "alpha": 0.5 },
     "linearBlends": [
       [
         "LeftForeArm",
@@ -30,5 +31,35 @@
     ],
     "thighCeiling": 1.0,
     "clavicleFloor": 0.0
-  }
+  },
+  "extras": [
+    {
+      "name": "rod",
+      "select": {
+        "box": {
+          "min": [
+            null,
+            0.2,
+            0.45
+          ],
+          "max": [
+            null,
+            null,
+            0.7
+          ]
+        },
+        "grow": {
+          "seeds": [
+            [
+              0.0,
+              0.3,
+              0.575
+            ]
+          ],
+          "crease": 180
+        }
+      },
+      "remove": true
+    }
+  ]
 }

@@ -5,9 +5,11 @@
   "parts": {
     "handPartOffset": 0.03,
     "armShoulderInset": 0.3,
-    "wristX": 0.56
+    "wristX": 0.56,
+    "armMinLength": null
   },
   "weights": {
+    "jointSmooth": { "joints": ["LeftShoulder", "RightShoulder", "LeftArm", "RightArm"], "radius": 0.06, "iterations": 20, "alpha": 0.5 },
     "linearBlends": [
       [
         "LeftForeArm",
