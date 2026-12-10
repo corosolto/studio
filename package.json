@@ -8,6 +8,7 @@
   "scripts": {
     "check": "node tools/studio-check.mjs",
     "check:asset-gen": "node tools/checks/gen-asset-pbr-check.mjs",
+    "check:baked-manifest": "python3 -B tools/checks/baked-family-manifest-check.py",
     "check:pistol-source": "node tools/checks/pistol-hires-pilot-check.mjs",
     "smoke:pack": "node tools/smoke-pack.mjs",
     "pack:validate": "node tools/validate-pack.mjs"

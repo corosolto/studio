@@ -35,6 +35,9 @@ npm run check
 npm run check:asset-gen
 npm run check:pistol-source
 
+# Baked-family CLI forwarding without Blender or licensed assets
+npm run check:baked-manifest
+
 # Valid-package and hash-mutant smoke tests
 npm run smoke:pack
 
